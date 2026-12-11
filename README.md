@@ -1,11 +1,20 @@
 # 🌆 Neon Bay
 
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
+  <img src="https://img.shields.io/github/last-commit/rsvmusabb/gta6-neon-bay" alt="Last commit">
+  <img src="https://img.shields.io/github/repo-size/rsvmusabb/gta6-neon-bay" alt="Repo size">
+  <img src="https://img.shields.io/github/license/rsvmusabb/gta6-neon-bay" alt="License MIT">
+</p>
+
 [![make.fun · gta6-01](https://make.fun/badge/gta6-01.svg)](https://make.fun/bounty/gta6-01?utm_source=github&utm_medium=readme&utm_campaign=gta6-01)
 [![rank](https://make.fun/badge/gta6-01/lyssandr/gta6-neon-bay/rank.svg)](https://make.fun/bounty/gta6-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=gta6-01)
 [![reward](https://make.fun/badge/gta6-01/lyssandr/gta6-neon-bay/reward.svg)](https://make.fun/bounty/gta6-01?utm_source=github&utm_medium=readme&utm_campaign=gta6-01)
-[![License: MIT](https://img.shields.io/github/license/rsvmusabb/gta6-neon-bay)](https://github.com/rsvmusabb/gta6-neon-bay/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/rsvmusabb/gta6-neon-bay)](https://github.com/rsvmusabb/gta6-neon-bay/stargazers)
-[![Forks](https://img.shields.io/github/forks/rsvmusabb/gta6-neon-bay)](https://github.com/rsvmusabb/gta6-neon-bay/forks)
+
+<p align="center"><i>Open world 3D · Neon grid city · Six story missions · Steal cars · Outrun the police</i></p>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=js,threejs,html,css,github,md" alt="Tech"></p>
 
 **Neon Bay** is a complete open world crime game that runs in a desktop browser from static files, built for make.fun's "Make GTA 6" bounty. You are Ray "Vex" Marlowe, a wheelman fresh out of lockup who owes the harbour crew $5,000. Explore a sun soaked neon grid city on foot and by car, steal rides, outrun the police, and work six story missions for Dana and Marco, from a first set of wheels to the big getaway.
 
